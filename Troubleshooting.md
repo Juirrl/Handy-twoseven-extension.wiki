@@ -20,3 +20,8 @@ The extension works by watching for changes to the video, which include pause, p
 
 Sometimes you have to restart the handy or re-upload the video. I don't know if this is an issue with the handy or the extension.
 I will try to have the extension provide more feedback.
+
+## When I play or pause the video locally and then resync, the handy does not react.
+
+Twoseven does not send a message to the console when you resync, therefore the extension cannot react.  
+I suggest going to Manage Room and setting 'Can non-admins control their own video playback?' to No.
