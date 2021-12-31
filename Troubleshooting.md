@@ -24,4 +24,4 @@ I will try to have the extension provide more feedback.
 ## When I play or pause the video locally and then resync, the handy does not react.
 
 Twoseven does not send a message to the console when you resync, therefore the extension cannot react.  
-I suggest going to Manage Room and setting 'Can non-admins control their own video playback?' to No.
+I suggest going to 'Manage Room' and setting 'Can non-admins control their own video playback?' to No.
