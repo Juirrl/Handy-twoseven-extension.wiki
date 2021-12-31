@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## How do you install a local extension?
 
 * Open chrome's extensions menu, by clicking on the icon that looks like a puzzle piece.
