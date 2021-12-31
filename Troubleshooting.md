@@ -2,9 +2,9 @@
 
 ## How do you install a local extension?
 
-Open chrome's extensions menu, by clicking on the icon that looks like a puzzle piece.
-At the bottom of that is a gear icon, and manage extensions. Select that.
-Select the 'Load unpacked' button.
+* Open chrome's extensions menu, by clicking on the icon that looks like a puzzle piece.
+* At the bottom of that is a gear icon, and manage extensions. Select that.
+* Select the 'Load unpacked' button.
 
 ## Chrome can't see the file I downloaded.
 
