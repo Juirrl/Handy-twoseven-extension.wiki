@@ -1,5 +1,5 @@
-Welcome to the Handy-twoseven-extension wiki!
+# Welcome to the Handy-twoseven-extension wiki!
 
-[Installation](https://github.com/Juirrl/Handy-twoseven-extension/wiki/Installation)
+## [Installation](https://github.com/Juirrl/Handy-twoseven-extension/wiki/Installation)
 
-Troubleshooting
+## [Troubleshooting](https://github.com/Juirrl/Handy-twoseven-extension/wiki/Troubleshooting)
